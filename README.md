@@ -1,4 +1,4 @@
-[![Verify and deploy](https://github.com/zhoujc999/zhoujc999.github.io/actions/workflows/astro.yml/badge.svg?branch=master)](https://github.com/zhoujc999/zhoujc999.github.io/actions/workflows/astro.yml)
+[![Verify and deploy](https://github.com/zhoujc999/zhoujc999.github.io/actions/workflows/astro.yml/badge.svg?branch=main)](https://github.com/zhoujc999/zhoujc999.github.io/actions/workflows/astro.yml)
 
 # zhoujc999.github.io
 
@@ -76,8 +76,8 @@ Rules the motion code follows:
 
 ## Deployment
 
-`.github/workflows/astro.yml` runs on every pull request and every push to `master`: type-check,
-build, and the full browser test suite. A push to `master` that passes is then deployed to GitHub
+`.github/workflows/astro.yml` runs on every pull request and every push to `main`: type-check,
+build, and the full browser test suite. A push to `main` that passes is then deployed to GitHub
 Pages from `dist/`. Pull requests are verified but never deployed.
 
 ## Blog

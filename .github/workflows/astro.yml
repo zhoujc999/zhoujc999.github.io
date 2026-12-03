@@ -2,7 +2,7 @@ name: Verify and deploy
 
 on:
   push:
-    branches: ["master"]
+    branches: ["main"]
   pull_request:
   workflow_dispatch:
 
@@ -31,7 +31,7 @@ jobs:
             playwright-report/
             test-results/
       - uses: actions/upload-pages-artifact@v5
-        if: github.ref == 'refs/heads/master'
+        if: github.ref == 'refs/heads/main'
         with:
           path: dist/
 
@@ -39,7 +39,7 @@ jobs:
   # live on this job, not the workflow: at workflow level a pull-request run
   # could cancel a queued deploy.
   deploy:
-    if: github.ref == 'refs/heads/master'
+    if: github.ref == 'refs/heads/main'
     needs: verify
     runs-on: ubuntu-latest
     permissions:
